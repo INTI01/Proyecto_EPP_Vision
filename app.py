@@ -71,8 +71,8 @@ with tab_monitor:
         else:
             slot_estado.info("⏳ **En espera de personal...**")
 
-        slot_trabajadores.metric("👷 Trabajadores", conteo.get("Person", 0))
-        slot_cascos.metric("🪖 Cascos", conteo.get("helmet", 0))
+        slot_trabajadores.metric("👷 Trabajadores", conteo.get("Total_Trabajadores", conteo.get("Person", 0)))
+        slot_cascos.metric("⛑ Cascos", conteo.get("helmet", 0))
         slot_chalecos.metric("🦺 Chalecos", conteo.get("vest", 0))
 
     if modo_entrada == "🖼️ Imagen de Prueba":
